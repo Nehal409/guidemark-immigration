@@ -147,11 +147,11 @@ export default function AssessmentPage() {
   // Success state
   // -------------------------------------------------------------------------
 
-  if (submitted) {
-    return (
+    if (submitted) {
+      return (
       <>
         {/* Hero */}
-        <section className="bg-navy py-12 md:py-16">
+        <section className="bg-navy pt-24 pb-12 md:pt-28 md:pb-16">
           <div className="container-site text-center">
             <h1 className="font-heading text-3xl text-text-on-dark md:text-4xl">
               Free Immigration Assessment
@@ -194,7 +194,7 @@ export default function AssessmentPage() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-navy py-12 md:py-16">
+      <section className="bg-navy pt-24 pb-12 md:pt-28 md:pb-16">
         <div className="container-site text-center">
           <h1 className="font-heading text-3xl text-text-on-dark md:text-4xl">
             Free Immigration Assessment
