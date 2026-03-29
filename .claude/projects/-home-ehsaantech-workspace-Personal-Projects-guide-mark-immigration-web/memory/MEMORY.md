@@ -1,0 +1,2 @@
+- [Guidemark Project Overview](project_guidemark.md) — Tech stack, architecture, key decisions for immigration consulting website
+- [User Profile](user_ehsaan.md) — Developer role, prefers Next.js + modern stack, UI-first workflow
